@@ -1,0 +1,5 @@
+davisignhash.ayuda.SearchTextLocationExtractionStrategy$TextRectangle
+davisignhash.ayuda.SearchTextLocationExtractionStrategy$AscentDescentTextChunkLocation
+davisignhash.ayuda.SearchTextLocationExtractionStrategy$1
+davisignhash.config.ConfigFirmaHash
+davisignhash.ayuda.SearchTextLocationExtractionStrategy

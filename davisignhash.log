@@ -1,0 +1,29 @@
+ago 12, 2025 3:57:16 PM davisignhash.principal.EjecutorPrueba cargarCertificadosIntermedios
+INFORMACIÓN: Cargando certificado intermedio: CN=AC CAMERFIRMA PERÚ - 2016, O=AC CAMERFIRMA S.A., OID.2.5.4.97=VATES-A82743287, SERIALNUMBER=A82743287, OU=AC CAMERFIRMA PERÚ - 2016, OU=see current address at https://www.camerfirma.com/address, L=MADRID, ST=MADRID, C=ES
+ago 12, 2025 3:57:16 PM davisignhash.principal.EjecutorPrueba cargarCertificadosIntermedios
+INFORMACIÓN: Cargando certificado intermedio: CN=AC CAMERFIRMA PERÚ CERTIFICADOS - 2016, O=CAMERFIRMA PERÚ S.A.C., OID.2.5.4.97=NTRPE-20566302447, SERIALNUMBER=20566302447, OU=AC CAMERFIRMA PERÚ CERTIFICADOS - 2016, OU=see current address at www.camerfirma.com.pe/address, L=LIMA, ST=LIMA, C=PE
+ago 12, 2025 3:57:17 PM davisignhash.principal.EjecutorPrueba <clinit>
+INFORMACIÓN: Configuración de seguridad inicializada correctamente
+ago 12, 2025 3:57:18 PM davisignhash.principal.EjecutorPrueba calcularHashDocumento
+INFORMACIÓN: Hash calculado: wyaN4ZcOvqXXDBDR+vSIg7BfbjtMp+s57MW6qcQigTk=
+ago 12, 2025 3:57:18 PM davisignhash.principal.EjecutorPrueba firmarDocumento
+INFORMACIÓN: Enviando hash al servidor...
+ago 12, 2025 3:57:18 PM davisignhash.principal.EjecutorPrueba procesarRespuestaServidor
+INFORMACIÓN: Hash recibido válido: 32 bytes
+ago 12, 2025 3:57:18 PM davisignhash.principal.EjecutorPrueba procesarRespuestaServidor
+INFORMACIÓN: Firma recibida válida: 256 bytes
+ago 12, 2025 3:57:18 PM davisignhash.principal.EjecutorPrueba procesarRespuestaServidor
+INFORMACIÓN: Certificados recibidos: 4
+ago 12, 2025 3:57:18 PM davisignhash.principal.EjecutorPrueba validarCertificado
+INFORMACIÓN: 
+=== VALIDACION DE CERTIFICADO ===
+ago 12, 2025 3:57:18 PM davisignhash.principal.EjecutorPrueba validarCertificado
+INFORMACIÓN: Sujeto: C=PE, O=[SOLO PRUEBAS] ENTIDAD, OU=Issued by AC CAMERFIRMA PERÚ SAC ER [PE1], OU=87179202054, ST=AMAZONAS - LIMA, L=LIMA, CN=[SOLO PRUEBAS] DENOMINACIÓN, EMAILADDRESS=email_contacto@camerfirma.com
+ago 12, 2025 3:57:18 PM davisignhash.principal.EjecutorPrueba validarCertificado
+INFORMACIÓN: Emisor: CN=AC CAMERFIRMA PERÚ CERTIFICADOS - 2016, O=CAMERFIRMA PERÚ S.A.C., OID.2.5.4.97=NTRPE-20566302447, SERIALNUMBER=20566302447, OU=AC CAMERFIRMA PERÚ CERTIFICADOS - 2016, OU=see current address at www.camerfirma.com.pe/address, L=LIMA, ST=LIMA, C=PE
+ago 12, 2025 3:57:18 PM davisignhash.principal.EjecutorPrueba validarCertificado
+INFORMACIÓN: Certificado válido en el tiempo
+ago 12, 2025 3:57:18 PM davisignhash.principal.EjecutorPrueba firmarDocumento
+GRAVE: ERROR en comunicación con servidor: Error validando certificado: Error al leer políticas del certificado
+ago 12, 2025 3:57:18 PM davisignhash.principal.EjecutorPrueba main
+GRAVE: ERROR en el proceso de firma: Error validando certificado: Error al leer políticas del certificado
